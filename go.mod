@@ -1,6 +1,6 @@
 module github.com/vmware/vcf-sdk-go
 
-go 1.26.8
+go 1.26.12
 
 require github.com/oapi-codegen/runtime v1.10.1
 
