@@ -10,8 +10,8 @@ A Go SDK for the VMware Cloud Foundation.
 
 Required if building the SDK.
 
-* [Go][golang-install] v1.26.8
-* [oapi-codegen][oapi-codegen] v2.8.0, fetched automatically by `go generate`
+* [Go][golang-install] v1.26.12
+* [oapi-codegen][oapi-codegen]
 
 ### Generate the SDK
 
